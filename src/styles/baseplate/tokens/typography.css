@@ -1,0 +1,44 @@
+@import url("https://fonts.googleapis.com/css2?family=Geist:wght@300..700&family=Geist+Mono:wght@400..600&display=swap");
+
+:root {
+  --font-sans: "Geist", ui-sans-serif, system-ui, "Helvetica Neue", Helvetica, Arial, sans-serif;
+  --font-mono: "Geist Mono", ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+
+  /* Size ramp — app UI sits at --text-sm / --text-base */
+  --text-2xs: 11px;
+  --text-xs: 12px;
+  --text-sm: 13px;
+  --text-base: 14px;
+  --text-md: 15px;
+  --text-lg: 17px;
+  --text-xl: 20px;
+  --text-2xl: 24px;
+  --text-3xl: 30px;
+  --text-4xl: 38px;
+  --text-5xl: 48px;
+
+  --weight-light: 300;
+  --weight-regular: 400;
+  --weight-medium: 500;
+  --weight-semibold: 600;
+
+  --leading-none: 1;
+  --leading-tight: 1.2;
+  --leading-snug: 1.35;
+  --leading-normal: 1.5;
+  --leading-relaxed: 1.65;
+
+  --tracking-tighter: -0.022em;
+  --tracking-tight: -0.011em;
+  --tracking-normal: 0;
+  --tracking-wide: 0.06em;
+
+  /* Semantic type roles */
+  --type-display: var(--weight-medium) var(--text-4xl) / var(--leading-tight) var(--font-sans);
+  --type-title: var(--weight-medium) var(--text-xl) / var(--leading-snug) var(--font-sans);
+  --type-heading: var(--weight-medium) var(--text-md) / var(--leading-snug) var(--font-sans);
+  --type-body: var(--weight-regular) var(--text-base) / var(--leading-normal) var(--font-sans);
+  --type-ui: var(--weight-regular) var(--text-sm) / var(--leading-snug) var(--font-sans);
+  --type-label: var(--weight-medium) var(--text-xs) / var(--leading-snug) var(--font-sans);
+  --type-mono: var(--weight-regular) var(--text-xs) / var(--leading-snug) var(--font-mono);
+}

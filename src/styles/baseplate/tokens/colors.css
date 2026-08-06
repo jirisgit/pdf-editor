@@ -1,0 +1,139 @@
+:root {
+  /* ═══ THE ONE KNOB ═══════════════════════════════════════════════
+     Change --accent-hue per project. Everything gradient-accented
+     re-derives from it. Optionally nudge chroma / spread.
+     162 mint · 250 blue · 285 violet · 25 red · 60 amber · 200 cyan  */
+  --accent-hue: 162;
+  --accent-chroma: 0.145;
+  --accent-spread: 24;
+
+  --accent-h-lo: calc(var(--accent-hue) - var(--accent-spread) / 2);
+  --accent-h-hi: calc(var(--accent-hue) + var(--accent-spread) / 2);
+
+  /* Light stops sit at L 0.625-0.700: contrast at a fixed oklch L varies with hue
+     in sRGB luminance, and below 0.625 the dark ink fails AA on warm and violet
+     hues. Do not darken these to "richen" the accent. */
+  --accent-lo: oklch(0.625 var(--accent-chroma) var(--accent-h-lo));
+  --accent-hi: oklch(0.700 var(--accent-chroma) var(--accent-h-hi));
+  --accent: oklch(0.635 var(--accent-chroma) var(--accent-hue));
+  --gradient-accent: linear-gradient(112deg, var(--accent-lo), var(--accent-hi));
+  --gradient-accent-v: linear-gradient(180deg, var(--accent-hi), var(--accent-lo));
+
+  --accent-text: oklch(0.50 var(--accent-chroma) var(--accent-hue));
+  --accent-soft: oklch(0.962 0.028 var(--accent-hue));
+  --accent-border: oklch(0.86 0.06 var(--accent-hue));
+  --accent-ring: oklch(0.635 var(--accent-chroma) var(--accent-hue) / 0.22);
+  --text-on-accent: oklch(0.165 0.020 var(--accent-hue));
+
+  /* ═══ Neutrals — cool grey, chroma kept under 0.011 ═══ */
+  --neutral-hue: 258;
+  --n-0: #ffffff;
+  --n-25: oklch(0.987 0.002 var(--neutral-hue));
+  --n-50: oklch(0.972 0.003 var(--neutral-hue));
+  --n-100: oklch(0.948 0.004 var(--neutral-hue));
+  --n-200: oklch(0.908 0.006 var(--neutral-hue));
+  --n-300: oklch(0.858 0.007 var(--neutral-hue));
+  --n-400: oklch(0.722 0.009 var(--neutral-hue));
+  --n-500: oklch(0.545 0.010 var(--neutral-hue));
+  --n-600: oklch(0.502 0.010 var(--neutral-hue));
+  --n-700: oklch(0.402 0.010 var(--neutral-hue));
+  --n-800: oklch(0.302 0.010 var(--neutral-hue));
+  --n-900: oklch(0.222 0.009 var(--neutral-hue));
+  --n-950: oklch(0.168 0.008 var(--neutral-hue));
+  --n-1000: oklch(0.122 0.007 var(--neutral-hue));
+
+  /* ═══ Status ═══ */
+  --danger: oklch(0.575 0.185 25);
+  --text-on-danger: var(--n-0);
+  --danger-text: oklch(0.50 0.175 25);
+  --danger-soft: oklch(0.960 0.030 25);
+  --danger-border: oklch(0.86 0.070 25);
+  --warning: oklch(0.700 0.150 72);
+  --warning-text: oklch(0.545 0.130 62);
+  --warning-soft: oklch(0.965 0.038 78);
+  --warning-border: oklch(0.87 0.080 78);
+  --success: oklch(0.585 0.140 150);
+  --success-text: oklch(0.500 0.130 150);
+  --success-soft: oklch(0.962 0.030 150);
+  --success-border: oklch(0.86 0.065 150);
+  --info: oklch(0.585 0.145 252);
+  --info-text: oklch(0.510 0.150 252);
+  --info-soft: oklch(0.963 0.028 252);
+  --info-border: oklch(0.86 0.060 252);
+
+  /* ═══ Semantic surfaces — LIGHT ═══ */
+  --surface-page: var(--n-25);
+  --surface-card: var(--n-0);
+  --surface-raised: var(--n-0);
+  --surface-sunken: var(--n-50);
+  --surface-hover: var(--n-50);
+  --surface-active: var(--n-100);
+  --surface-disabled: var(--n-50);
+  --surface-inverse: var(--n-950);
+
+  --border-subtle: var(--n-200);
+  --border-default: var(--n-300);
+  --border-strong: var(--n-400);
+
+  --text-primary: var(--n-950);
+  --text-secondary: var(--n-600);
+  --text-muted: var(--n-500);
+  --text-disabled: var(--n-400);
+  --text-inverse: var(--n-25);
+
+  --track: var(--n-200);
+  --tooltip-bg: var(--n-950);
+  --tooltip-fg: var(--n-25);
+  --shadow-rgb: 18 20 30;
+  --scrim: rgb(18 20 30 / 0.42);
+}
+
+[data-theme="dark"] {
+  --accent-lo: oklch(0.625 var(--accent-chroma) var(--accent-h-lo));
+  --accent-hi: oklch(0.755 var(--accent-chroma) var(--accent-h-hi));
+  --accent: oklch(0.700 var(--accent-chroma) var(--accent-hue));
+  --accent-text: oklch(0.800 0.120 var(--accent-hue));
+  --accent-soft: oklch(0.268 0.042 var(--accent-hue));
+  --accent-border: oklch(0.385 0.062 var(--accent-hue));
+  --accent-ring: oklch(0.700 var(--accent-chroma) var(--accent-hue) / 0.26);
+
+  --danger: oklch(0.640 0.185 25);
+  --text-on-danger: oklch(0.165 0.020 25);  /* white fails AA on the lifted dark red */
+  --danger-text: oklch(0.760 0.140 25);
+  --danger-soft: oklch(0.265 0.055 25);
+  --danger-border: oklch(0.390 0.085 25);
+  --warning-text: oklch(0.810 0.130 78);
+  --warning-soft: oklch(0.272 0.050 72);
+  --warning-border: oklch(0.400 0.075 72);
+  --success-text: oklch(0.780 0.130 150);
+  --success-soft: oklch(0.265 0.048 150);
+  --success-border: oklch(0.385 0.070 150);
+  --info-text: oklch(0.775 0.120 252);
+  --info-soft: oklch(0.272 0.048 252);
+  --info-border: oklch(0.395 0.070 252);
+
+  --surface-page: var(--n-1000);
+  --surface-card: var(--n-950);
+  --surface-raised: var(--n-900);
+  --surface-sunken: oklch(0.100 0.006 var(--neutral-hue));
+  --surface-hover: oklch(0.212 0.009 var(--neutral-hue));
+  --surface-active: oklch(0.262 0.010 var(--neutral-hue));
+  --surface-disabled: oklch(0.195 0.008 var(--neutral-hue));
+  --surface-inverse: var(--n-50);
+
+  --border-subtle: oklch(0.262 0.008 var(--neutral-hue));
+  --border-default: oklch(0.322 0.009 var(--neutral-hue));
+  --border-strong: oklch(0.432 0.010 var(--neutral-hue));
+
+  --text-primary: var(--n-25);
+  --text-secondary: oklch(0.722 0.008 var(--neutral-hue));
+  --text-muted: oklch(0.625 0.008 var(--neutral-hue));
+  --text-disabled: oklch(0.452 0.008 var(--neutral-hue));
+  --text-inverse: var(--n-1000);
+
+  --track: oklch(0.302 0.010 var(--neutral-hue));
+  --tooltip-bg: var(--n-100);
+  --tooltip-fg: var(--n-1000);
+  --shadow-rgb: 0 0 4;
+  --scrim: rgb(0 0 4 / 0.62);
+}

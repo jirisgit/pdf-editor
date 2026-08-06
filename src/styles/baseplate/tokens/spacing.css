@@ -1,0 +1,28 @@
+:root {
+  --space-0: 0px;
+  --space-px: 1px;
+  --space-0-5: 2px;
+  --space-1: 4px;
+  --space-1-5: 6px;
+  --space-2: 8px;
+  --space-2-5: 10px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --space-10: 40px;
+  --space-12: 48px;
+  --space-16: 64px;
+  --space-20: 80px;
+
+  /* Semantic rhythm */
+  --gap-inline: var(--space-2);      /* icon-to-label, chip rows */
+  --gap-control: var(--space-1-5);   /* label to field */
+  --gap-field: var(--space-4);       /* field to field */
+  --gap-group: var(--space-6);       /* group to group */
+  --gap-section: var(--space-10);    /* section to section */
+  --pad-card: var(--space-4);
+  --pad-page: var(--space-6);
+  --measure: 68ch;                   /* max reading width */
+}

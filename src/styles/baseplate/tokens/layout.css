@@ -1,0 +1,15 @@
+:root {
+  --control-h-sm: 28px;
+  --control-h: 34px;
+  --control-h-lg: 40px;
+  --control-px: 10px;
+  --touch-min: 44px;      /* minimum hit target on touch surfaces */
+
+  --border-hairline: 1px;
+  --indicator-w: 2px;     /* gradient bars: accordion, toast, tabs, card cap */
+  --topbar-h: 3px;
+
+  --sidebar-w: 236px;
+  --header-h: 52px;
+  --content-max: 1080px;
+}

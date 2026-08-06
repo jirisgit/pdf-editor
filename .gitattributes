@@ -1,0 +1,15 @@
+# Store text with LF in the repository whatever the checkout platform does, so
+# Windows and macOS contributors do not trade whole-file whitespace diffs.
+* text=auto eol=lf
+
+# Binary, never touched
+*.pdf binary
+*.png binary
+*.jpg binary
+*.ttf binary
+*.otf binary
+*.woff binary
+*.woff2 binary
+*.bcmap binary
+
+package-lock.json -diff linguist-generated

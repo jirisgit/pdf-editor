@@ -1,0 +1,13 @@
+:root {
+  --radius-xs: 3px;
+  --radius-sm: 4px;
+  --radius-md: 6px;
+  --radius-lg: 8px;
+  --radius-xl: 12px;
+  --radius-2xl: 16px;
+  --radius-full: 999px;
+
+  --radius-control: var(--radius-md);  /* buttons, inputs, selects — 6px */
+  --radius-card: var(--radius-lg);
+  --radius-overlay: var(--radius-xl);
+}
